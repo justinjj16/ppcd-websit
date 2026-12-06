@@ -2,7 +2,7 @@ import { VideoType } from "@/types/video";
 
 const liveVideoData: VideoType[] = [
   {
-    videoId: "UzylcAoun2k",
+    videoId: "OwBRHeVX-fY",
     isLive: true,
     title: "Sunday Worship | Live | Nov 29, 2026 | 09:30 to 12:00",
     date: "Nov 29, 2026",
