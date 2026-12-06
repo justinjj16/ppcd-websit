@@ -4,8 +4,8 @@ const liveVideoData: VideoType[] = [
   {
     videoId: "OwBRHeVX-fY",
     isLive: true,
-    title: "Sunday Worship | Live | Nov 29, 2026 | 09:30 to 12:00",
-    date: "Nov 29, 2026",
+    title: "Sunday Worship | Live | Dec 06, 2026 | 09:30 to 12:00",
+    date: "Dec 06, 2026",
     thumbnail: "/images/video/great_is.png",
     sundayLive: true,
   },
